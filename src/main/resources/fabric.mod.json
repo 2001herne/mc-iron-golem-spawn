@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "golem-spawn-checker",
   "version": "${version}",
-  "name": "golem-spawn-checker",
+  "name": "Iron Golem Spawn Checker",
   "description": "Shows the area where Iron Golems can spawn by villagers.",
   "authors": ["MossShade"],
   "contact": {
